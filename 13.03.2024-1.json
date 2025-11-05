@@ -1,0 +1,25 @@
+{
+    "name": "Stacy Blankenship",
+    "age": 54,
+    "address": {
+        "street": "Chloe Shoals",
+        "city": "Odonnellhaven",
+        "state": "Nevada",
+        "zip": "41038"
+    },
+    "contact": {
+        "phone": "(495)439-3509",
+        "servicePhone": "800613142"
+    },
+    "birthday": "1971-30-04",
+    "ip": "175.73.249.31",
+    "foo": "bar",
+    "profile": {
+        "about": "Shake mind should executive nor only. Food around toward last entire give.\nLoss smile run idea. Card interview resource might.",
+        "bio": "Summer camera certainly situation letter check campaign. Head use two enter great. Huge brother enough experience find account.\nDecision move perform. Truth usually decision father method."
+    },
+    "currency": [
+        "JOD",
+        "Jordanian dinar"
+    ]
+}
