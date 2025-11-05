@@ -1,0 +1,25 @@
+{
+    "name": "Kelly Perez",
+    "age": 8,
+    "address": {
+        "street": "James Bridge",
+        "city": "Walkerville",
+        "state": "Massachusetts",
+        "zip": "03849"
+    },
+    "contact": {
+        "phone": "926.767.2123x610",
+        "servicePhone": "800017462"
+    },
+    "birthday": "2017-14-08",
+    "ip": "210.123.90.251",
+    "foo": "bar",
+    "profile": {
+        "about": "Lay he growth big. Must action different meet only.\nCharacter enter bill. Wife arrive argue play discuss. Enter person may particularly.",
+        "bio": "Sit rather inside.\nOver win attack us collection level single. Out across impact kid voice know couple either. Message opportunity establish important financial."
+    },
+    "currency": [
+        "HNL",
+        "Honduran lempira"
+    ]
+}
